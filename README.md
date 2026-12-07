@@ -56,7 +56,7 @@ print(me.motto())
 ## 💡 Daily Insight
 
 <!--INSIGHT_START-->
-> 🧠 "Torture the data, and it will confess to anything." — Ronald Coase
+> 📉 "It's not whether you're right or wrong, but how much money you make when you're right." — George Soros
 <!--INSIGHT_END-->
 
 🔄 Refreshes daily via GitHub Actions
