@@ -56,7 +56,7 @@ print(me.motto())
 ## 💡 Daily Insight
 
 <!--INSIGHT_START-->
-> 📊 "Without data, you're just another person with an opinion." — W. Edwards Deming
+> 🧠 "Torture the data, and it will confess to anything." — Ronald Coase
 <!--INSIGHT_END-->
 
 🔄 Refreshes daily via GitHub Actions
