@@ -56,7 +56,7 @@ print(me.motto())
 ## 💡 Daily Insight
 
 <!--INSIGHT_START-->
-> 💼 "Do not save what is left after spending, but spend what is left after saving." — Warren Buffett
+> 📉 "It's not whether you're right or wrong, but how much money you make when you're right." — George Soros
 <!--INSIGHT_END-->
 
 🔄 Refreshes daily via GitHub Actions
