@@ -56,7 +56,7 @@ print(me.motto())
 ## 💡 Daily Insight
 
 <!--INSIGHT_START-->
-> 📉 "It's not whether you're right or wrong, but how much money you make when you're right." — George Soros
+> 💳 "Beware of little expenses; a small leak will sink a great ship." — Benjamin Franklin
 <!--INSIGHT_END-->
 
 🔄 Refreshes daily via GitHub Actions
