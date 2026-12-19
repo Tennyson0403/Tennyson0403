@@ -75,7 +75,7 @@ print(me.motto())
 
 | **🏦 [Escrow Invoice Operations Dashboard](https://github.com/Tennyson0403/escrow-invoice-ops-dashboard)** `Power BI · DAX · Python`<br>Power BI dashboard on synthetic escrow insurance invoice data: turnaround time, investor-approval delays, duplicates/resubmissions and pending aging, with a documented data model and DAX measures. | **🐍 [Customer Analysis](https://github.com/Tennyson0403/customer-analysis)** `Python · Pandas · Matplotlib`<br>Segmented 1,200 synthetic bank customers by income and engagement. Customers holding 1 product churned at ~17% vs 0% for 4+ products (an observed association, not proven causation). |
 | --- | --- |
-| **📈 Retail Sales Dashboard** `Advanced Excel · PivotTables · Charts`<br>Built interactive Excel dashboards with PivotTables and charts to visualise sales trends and support reporting insight. | **📒 Basic Financial Ledger** `Tally Prime`<br>Recorded transactions and generated ledgers for academic coursework. |
+| **📈 [Retail Sales Dashboard](https://github.com/Tennyson0403/retail-sales-dashboard)** `Advanced Excel · PivotTables · Charts`<br>Built interactive Excel dashboards with PivotTables and charts to visualise sales trends and support reporting insight. | **📒 [Basic Financial Ledger](https://github.com/Tennyson0403/basic-financial-ledger)** `Tally Prime`<br>Recorded transactions and generated ledgers for academic coursework. |
 
 ## 🏆 Certifications & Training
 
