@@ -1,10 +1,10 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Benjamin%20Sundar&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Banking%20Associate%20%40%20Accenture%20%7C%20Aspiring%20Data%20Analyst&descAlignY=62&descSize=16)
+![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Benjamin%20Sundar&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Banking%20Associate%20%40%20Accenture%20%7C%20Data%20Analyst&descAlignY=62&descSize=16)
 
 </div>
 
-| <img src="https://raw.githubusercontent.com/Tennyson0403/Tennyson0403/main/profile.png" width="140" alt="Benjamin Sundar"/> | 👋 **Hi, I'm Benjamin**<br><br>💼 **Banking Associate** @ Accenture — Escrow Insurance Processing, JPMorgan Chase<br>📊 Building toward a career in **Data Analytics**, one dashboard at a time<br>📍 Chennai, Tamil Nadu, India<br>🎓 B.Com — Business Mathematics & Data Analytics |
+| <img src="https://raw.githubusercontent.com/Tennyson0403/Tennyson0403/main/profile.png" width="140" alt="Benjamin Sundar"/> | 👋 **Hi, I'm Benjamin**<br><br>💼 **Banking Associate** @ Accenture — Escrow Insurance Processing, JPMorgan Chase<br>📊 **Data Analyst** — Excel · Power BI · Python · MySQL<br>📍 Chennai, Tamil Nadu, India<br>🎓 B.Com (General) — Nazareth College of Arts & Science |
 | --- | --- |
 
 ## 🧑‍💻 About Me
@@ -14,11 +14,11 @@ class Benjamin:
     def __init__(self):
         self.name = "Benjamin Sundar F"
         self.location = "Chennai, Tamil Nadu, India"
-        self.degree = "B.Com — Business Mathematics & Data Analytics"
+        self.degree = "B.Com (General)"
         self.role = "Banking Associate @ Accenture (JPMorgan Chase escrow insurance processing)"
-        self.skills = ["Advanced Excel", "Power BI", "MySQL", "Python (Pandas, NumPy)", "Tally Prime"]
+        self.skills = ["Advanced Excel", "Power BI", "SQL", "MySQL", "Python (Pandas, NumPy, Matplotlib)"]
         self.certified_in = ["Python", "Advanced Excel", "MySQL", "Tally Prime", "HTML/CSS", "Data Analytics with Excel"]
-        self.fun_fact = "Started in commercial banking, now building toward data analytics"
+        self.fun_fact = "Banking operations by day, dashboards by night"
 
     def motto(self):
         return "Turning financial and operational data into insights, one dashboard at a time."
@@ -48,8 +48,6 @@ print(me.motto())
 ![Clarifire](https://img.shields.io/badge/Clarifire-37474F?style=for-the-badge)
 ![MS Office](https://img.shields.io/badge/MS_Office_Suite-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white)
 ![PowerPoint](https://img.shields.io/badge/PowerPoint-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 **💪 Core Strengths:** Documentation Control (G5/G2) · Audit-Readiness · Business Reporting · Problem-Solving · Team Collaboration
 
@@ -67,16 +65,17 @@ print(me.motto())
 
 > `Invoice Processing` `Investor Compliance` `Documentation Control` `Excel Trackers & Macros`
 
-- Process insurance invoices for escrow loan accounts, validating claims and disbursing payments to servicing agents and vendors
+- Process and validate **150–300 escrow and insurance documents and transactions per week, maintaining 100% accuracy** — validating claims and disbursing payments to servicing agents and vendors
 - Secure written stakeholder confirmation for investor-coded loans before payment, following investor-specific approval protocols
 - Generate G5 payment-proof and G2 final cheque documentation with strict no-reprint controls
 - Coordinate FedEx dispatch of finalized payment documents for timely, accurate delivery
 - Maintain multiple Excel trackers (disbursement, discarded duplicates/resubmissions, Clarifire, investor approvals) using macros to speed up validation and reduce manual errors
 
-## 🎓 Academic Projects
+## 📊 Featured Projects
 
-| **📊 Retail Sales Dashboard** `Excel · PivotTables · Charts`<br>Built interactive dashboards with PivotTables and charts to visualize sales trends and support reporting insight. | **🐍 [Customer Analysis](https://github.com/Tennyson0403/customer-analysis)** `Python · Pandas`<br>Segmented 1,200 bank customers by income and engagement. Product-holding customers showed 0% churn vs 17% otherwise (an observed association, not proven causation). | **📒 Basic Financial Ledger** `Tally Prime`<br>Recorded transactions and generated ledgers for academic coursework. |
-| --- | --- | --- |
+| **🏦 [Escrow Invoice Operations Dashboard](https://github.com/Tennyson0403/escrow-invoice-ops-dashboard)** `Power BI · DAX · Python`<br>Power BI dashboard on synthetic escrow insurance invoice data: turnaround time, investor-approval delays, duplicates/resubmissions and pending aging, with a documented data model and DAX measures. | **🐍 [Customer Analysis](https://github.com/Tennyson0403/customer-analysis)** `Python · Pandas · Matplotlib`<br>Segmented 1,200 synthetic bank customers by income and engagement. Customers holding 1 product churned at ~17% vs 0% for 4+ products (an observed association, not proven causation). |
+| --- | --- |
+| **📈 Retail Sales Dashboard** `Advanced Excel · PivotTables · Charts`<br>Built interactive Excel dashboards with PivotTables and charts to visualise sales trends and support reporting insight. | **📒 Basic Financial Ledger** `Tally Prime`<br>Recorded transactions and generated ledgers for academic coursework. |
 
 ## 🏆 Certifications & Training
 
@@ -117,9 +116,7 @@ print(me.motto())
 
 | Degree | Institution | Year |
 | --- | --- | --- |
-| Bachelor of Commerce | Nazareth College of Arts & Science, Chennai | 2022–2025 |
-| HSC (XII Std) | St. Johns Matriculation Hr. Sec. School | 2020–2022 |
-| SSLC (X Std) | Grace Park Convent Matriculation Hr. Sec. School | 2020 |
+| Bachelor of Commerce (General) | Nazareth College of Arts & Science, Chennai | 2022–2025 |
 
 ## 🗣️ Languages
 
@@ -131,6 +128,5 @@ Tamil (Native) · English (Professional Proficiency)
 [![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tennyson0403@gmail.com)
 [![Resume](https://img.shields.io/badge/Resume-2E7D32?style=for-the-badge&logo=readdotcv&logoColor=white)](https://github.com/Tennyson0403/Tennyson0403/blob/main/Benjamin_Sundar_Resume.pdf)
 
-[![Profile Views](https://komarev.com/ghpvc/?username=Tennyson0403&color=70a5fd&style=for-the-badge)](https://github.com/Tennyson0403)
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling)
