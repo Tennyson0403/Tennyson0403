@@ -126,7 +126,7 @@ Tamil (Native) · English (Professional Proficiency)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/benjaminsundar)
 [![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tennyson0403@gmail.com)
-[![Resume](https://img.shields.io/badge/Resume-2E7D32?style=for-the-badge&logo=readdotcv&logoColor=white)](https://github.com/Tennyson0403/Tennyson0403/blob/main/Benjamin_Sundar_Resume.pdf)
+[![Resume](https://img.shields.io/badge/Resume-2E7D32?style=for-the-badge&logo=readdotcv&logoColor=white)](https://raw.githubusercontent.com/Tennyson0403/Tennyson0403/main/Benjamin_Sundar_Resume.pdf)
 
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling)
