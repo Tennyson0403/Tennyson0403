@@ -93,6 +93,9 @@ print(me.motto())
 | 📊 | Digital Productivity — Microsoft Excel | Naan Mudhalvan · Microsoft |
 | 🤖 | AI Fluency — Use of AI in MS Word, Excel & PowerPoint | Naan Mudhalvan · Microsoft |
 | 🏦 | Banking, Accounting & Finance Basics for a Business | Naan Mudhalvan · Microsoft |
+| 🎓 | Master in Data Science (Python, R, Power BI, Tableau, Big Data, TensorFlow) — A+ | Apollo Computer Education |
+| 💼 | Business Analyst (30-hour, NSDC / Skill India) | RPS Academy |
+| 📒 | Tally Prime & Advanced Tally with Advanced Excel — A+ | Apollo Computer Education |
 
 **Accenture Learning**
 
@@ -107,6 +110,12 @@ print(me.motto())
 | 🔍 | Root Cause Analysis | Accenture Learning |
 
 *More details on [LinkedIn](https://www.linkedin.com/in/benjaminsundar).*
+
+## 🏅 Honors & Awards
+
+- 🥉 **3rd Place — Commerce Clash (Quiz)**, MERX 2024–2025 Intercollegiate Commerce Fest, Nazareth College of Arts and Science
+- 🥇 **1st Prize — Poster Making** ("Donate blood give life"), Red Ribbon Club, Nazareth College of Arts and Science
+- 🥊 **Bronze — 1st South Republic Day Boxing Championship 2020** (46–48 kg), Tamil Nadu Boxing Association
 
 ## 🙋 Extracurricular
 
@@ -123,7 +132,7 @@ print(me.motto())
 
 ## 🗣️ Languages
 
-Tamil (Native) · English (Professional Proficiency)
+Tamil (Native) · English (Professional Proficiency) · Hindi (Elementary — Hindi Prachar Sabha Rashtrabhasha)
 
 ## 📬 Let's Connect
 
