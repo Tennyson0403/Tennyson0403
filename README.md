@@ -116,6 +116,8 @@ print(me.motto())
 - 🥉 **3rd Place — Commerce Clash (Quiz)**, MERX 2024–2025 Intercollegiate Commerce Fest, Nazareth College of Arts and Science
 - 🥇 **1st Prize — Poster Making** ("Donate blood give life"), Red Ribbon Club, Nazareth College of Arts and Science
 - 🥊 **Bronze — 1st South Republic Day Boxing Championship 2020** (46–48 kg), Tamil Nadu Boxing Association
+- 🥉 **3rd Place — Logo Designing**, MERX 2024–2025 Intercollegiate Commerce Fest, Nazareth College of Arts and Science
+- 🥈 **2nd Place — Photography**, Florista '25 Intra Collegiate Cultural Meet, Nazareth College of Arts and Science
 
 ## 🙋 Extracurricular
 
