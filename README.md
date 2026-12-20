@@ -54,7 +54,7 @@ print(me.motto())
 ## 💡 Daily Insight
 
 <!--INSIGHT_START-->
-> 💳 "Beware of little expenses; a small leak will sink a great ship." — Benjamin Franklin
+> 📉 "It's not whether you're right or wrong, but how much money you make when you're right." — George Soros
 <!--INSIGHT_END-->
 
 🔄 Refreshes daily via GitHub Actions
@@ -90,6 +90,9 @@ print(me.motto())
 | 🌐 | HTML & CSS | Apollo Computer Education |
 | 💼 | Data Science Combo Course (Python, Advanced Excel, Tally Prime) | Apollo Computer Education |
 | 📈 | Data Analytics with Excel | TNSDC |
+| 📊 | Digital Productivity — Microsoft Excel | Naan Mudhalvan · Microsoft |
+| 🤖 | AI Fluency — Use of AI in MS Word, Excel & PowerPoint | Naan Mudhalvan · Microsoft |
+| 🏦 | Banking, Accounting & Finance Basics for a Business | Naan Mudhalvan · Microsoft |
 
 **Accenture Learning**
 
@@ -126,7 +129,7 @@ Tamil (Native) · English (Professional Proficiency)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/benjaminsundar)
 [![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tennyson0403@gmail.com)
-[![Resume](https://img.shields.io/badge/Resume-2E7D32?style=for-the-badge&logo=readdotcv&logoColor=white)](https://raw.githubusercontent.com/Tennyson0403/Tennyson0403/main/Benjamin_Sundar_Resume.pdf)
+[![Resume](https://img.shields.io/badge/Resume-2E7D32?style=for-the-badge&logo=readdotcv&logoColor=white)](https://github.com/Tennyson0403/Tennyson0403/blob/main/Benjamin_Sundar_Resume.pdf)
 
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling)
