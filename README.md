@@ -54,7 +54,7 @@ print(me.motto())
 ## 💡 Daily Insight
 
 <!--INSIGHT_START-->
-> 📊 "In God we trust; all others bring data." — W. Edwards Deming
+> 💰 "Compound interest is the eighth wonder of the world. He who understands it, earns it; he who doesn't, pays it." — Albert Einstein
 <!--INSIGHT_END-->
 
 🔄 Refreshes daily via GitHub Actions
