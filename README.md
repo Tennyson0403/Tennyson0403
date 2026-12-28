@@ -54,7 +54,7 @@ print(me.motto())
 ## 💡 Daily Insight
 
 <!--INSIGHT_START-->
-> 📊 "In God we trust; all others bring data." — W. Edwards Deming
+> 💼 "Do not save what is left after spending, but spend what is left after saving." — Warren Buffett
 <!--INSIGHT_END-->
 
 🔄 Refreshes daily via GitHub Actions
