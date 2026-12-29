@@ -54,7 +54,7 @@ print(me.motto())
 ## 💡 Daily Insight
 
 <!--INSIGHT_START-->
-> 💼 "Do not save what is left after spending, but spend what is left after saving." — Warren Buffett
+> 🧮 "The goal is to turn data into information, and information into insight." — Carly Fiorina
 <!--INSIGHT_END-->
 
 🔄 Refreshes daily via GitHub Actions
