@@ -54,7 +54,7 @@ print(me.motto())
 ## 💡 Daily Insight
 
 <!--INSIGHT_START-->
-> 🧮 "The goal is to turn data into information, and information into insight." — Carly Fiorina
+> 💳 "Beware of little expenses; a small leak will sink a great ship." — Benjamin Franklin
 <!--INSIGHT_END-->
 
 🔄 Refreshes daily via GitHub Actions
