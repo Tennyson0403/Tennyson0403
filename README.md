@@ -54,7 +54,7 @@ print(me.motto())
 ## 💡 Daily Insight
 
 <!--INSIGHT_START-->
-> 💳 "Beware of little expenses; a small leak will sink a great ship." — Benjamin Franklin
+> 🏦 "In investing, what is comfortable is rarely profitable." — Robert Arnott
 <!--INSIGHT_END-->
 
 🔄 Refreshes daily via GitHub Actions
