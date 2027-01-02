@@ -1,10 +1,10 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Benjamin%20Sundar&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Banking%20Associate%20%40%20Accenture%20%7C%20Data%20Analyst&descAlignY=62&descSize=16)
+![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Benjamin%20Sundar&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Senior%20Banking%20Associate%20%40%20Accenture%20%7C%20Business%20Analyst&descAlignY=62&descSize=16)
 
 </div>
 
-| <img src="https://raw.githubusercontent.com/Tennyson0403/Tennyson0403/main/profile.png" width="140" alt="Benjamin Sundar"/> | 👋 **Hi, I'm Benjamin**<br><br>💼 **Banking Associate** @ Accenture — Escrow Insurance Processing, JPMorgan Chase<br>📊 **Data Analyst** — Excel · Power BI · Python · MySQL<br>📍 Chennai, Tamil Nadu, India<br>🎓 B.Com (General) — Nazareth College of Arts & Science |
+| <img src="https://raw.githubusercontent.com/Tennyson0403/Tennyson0403/main/profile.png" width="140" alt="Benjamin Sundar"/> | 👋 **Hi, I'm Benjamin**<br><br>💼 **Senior Banking Associate** @ Accenture — Escrow Insurance Processing, JPMorgan Chase<br>📊 **Business Analyst** — Excel · Power BI Reporting · Banking Operations<br>📍 Chennai, Tamil Nadu, India<br>🎓 B.Com (General) — Nazareth College of Arts & Science |
 | --- | --- |
 
 ## 🧑‍💻 About Me
@@ -15,8 +15,8 @@ class Benjamin:
         self.name = "Benjamin Sundar F"
         self.location = "Chennai, Tamil Nadu, India"
         self.degree = "B.Com (General)"
-        self.role = "Banking Associate @ Accenture (JPMorgan Chase escrow insurance processing)"
-        self.skills = ["Advanced Excel", "Power BI", "SQL", "MySQL", "Python (Pandas, NumPy, Matplotlib)"]
+        self.role = "Senior Banking Associate @ Accenture (JPMorgan Chase escrow insurance processing)"
+        self.skills = ["Advanced Excel", "Power BI Reporting", "Banking Operations", "MIS Reporting"]
         self.certified_in = ["Python", "Advanced Excel", "MySQL", "Tally Prime", "HTML/CSS", "Data Analytics with Excel"]
         self.fun_fact = "Banking operations by day, dashboards by night"
 
@@ -54,7 +54,7 @@ print(me.motto())
 ## 💡 Daily Insight
 
 <!--INSIGHT_START-->
-> 💡 "Not everything that counts can be counted, and not everything that can be counted counts." — William Bruce Cameron
+> 📉 "It's not whether you're right or wrong, but how much money you make when you're right." — George Soros
 <!--INSIGHT_END-->
 
 🔄 Refreshes daily via GitHub Actions
